@@ -1,6 +1,6 @@
 # Plain-JS Express app (no build step), so a single runtime stage based on
 # electron/ionic-kit templates/Dockerfile.node.
-FROM node:22-alpine
+FROM node:22.24.0-alpine
 WORKDIR /app
 # tini: see ENTRYPOINT.
 RUN apk add --no-cache tini \
